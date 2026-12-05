@@ -1,0 +1,51 @@
+.Iframe_Procesos_888_333{
+    position: relative;
+    padding-bottom: 68.25%;
+    height: 0;
+    margin: 15px;
+    overflow: hidden;
+    padding-left:25px;
+    
+
+}
+
+.Iframe_Procesos02_888_333{
+    position: relative;
+    padding-bottom: 54.25%;
+    height: 0;
+    margin: 15px;
+    overflow: scroll;
+    padding-left:25px;
+    
+
+}
+
+.contenedor_888_333{
+    display:FLEX;
+    justify-content: center;
+    
+
+
+}
+
+.Iframe_Procesos_888_333 iframe{
+
+    width: 500px;
+    height:152vh;
+	overflow: hidden;
+
+
+}
+
+.Iframe_Procesos02_888_333 iframe{
+
+    width: 100%;
+    height:200vh;
+	overflow: hidden;
+}
+
+
+#contenedorTabla888-333
+{
+background:red;
+}

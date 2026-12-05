@@ -1,0 +1,78 @@
+#contenedor01-PGN-9878496GNDJ
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    border-top:blue solid 1px;
+    border-left:blue solid 1px;     
+    margin-left: 80px;  
+    margin-top: -300px;
+    padding-left: 250px;
+    padding-right: 50px;
+   
+    
+}
+
+#contenedor02-PGN-9878496GNDJ
+{
+    
+    border-top:blue solid 1px;
+    border-left:blue solid 1px;     
+    margin-left: 200px;  
+    margin-top: -300px;
+    padding-left: 250px;
+    padding-right: 50px;
+    padding-top: 15px;
+   
+    
+}
+
+#contenedor01-PGN-9878496GNDJ section ul li
+{
+    list-style: none;
+    font-size: 15px;
+}
+
+#contenedor01-PGN-9878496GNDJ section ul li a:link
+{
+    text-decoration: none;
+}
+#contenedor01-PGN-9878496GNDJ section
+{   
+margin: 20px;
+background: #2D5089;
+padding-right: 15px;
+padding-top:15px; 
+-webkit-box-shadow: 14px 10px 5px 0px rgba(174,174,235,1);
+-moz-box-shadow: 14px 10px 5px 0px rgba(174,174,235,1);
+box-shadow: 14px 10px 5px 0px rgba(174,174,235,1);
+width: 40%;
+}
+
+
+#contenedor01-PGN-9878496GNDJ section ul li a
+{
+    color: white;
+}
+
+#imagen-PGN-9878496GNDJ{
+border-radius: 200px 200px 200px 200px;
+-moz-border-radius: 200px 200px 200px 200px;
+-webkit-border-radius: 200px 200px 200px 200px;
+width: 30%;
+height: 400px;
+margin-top: -52px;
+margin-left: -65px;
+
+}
+
+#contenedor01-PGN-9878496GNDJ section h1
+{
+    text-align: center;
+    color:rgb(202, 192, 192);
+    font-size: 20px;
+}
+#contenedor-PGN-9878496GNDJ
+{
+    width:  100%;
+}

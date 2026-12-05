@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css?family=Quicksand&display=swap');
+#contenedorTaps768uht6 ul li
+{
+
+   background:#2D5089;
+   padding: 10px;
+   margin-top: 10px;
+   color:white;
+   text-align: center;
+   font-family: 'Quicksand', sans-serif;
+   border-right: white solid 6px;
+   cursor: pointer;
+   font-size: 18px;
+   width: 30%;
+   
+}
+#contenedorTaps768uht6 
+{
+	margin-left: 10px;
+
+ 
+}
+#contenedorTaps768uht6 div
+{
+    border-right: #0296D6 solid 2px;
+    border-top: #0296D6 solid 2px;
+}
+#contenedorTaps768uht6 ul 
+{
+    display: flex; 
+    width: 40%;
+    margin: 0%;
+    list-style:none;
+}
+.contenedorTap768uht6Activo
+{
+
+width: 30%;
+border-radius: 10px 10px 0px 0px;
+-moz-border-radius: 10px 10px 0px 0px;
+-webkit-border-radius: 10px 10px 0px 0px;
+opacity: 0.7;
+font-weight:bold;
+font-size: 12px;
+
+}
+.contenedorTap768uht6Desactivo{
+display: none;
+}

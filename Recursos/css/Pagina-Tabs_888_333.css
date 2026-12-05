@@ -1,0 +1,65 @@
+.SubMenus_Procesos_888_333 button
+{
+   background: white;
+   border: 0;
+   color: grey;
+   font-size: 1em;
+   cursor: pointer;
+   padding-bottom:15px;
+}
+.SubMenus_Procesos_888_333 button:hover
+{
+color:    #01339E;
+font-size: 1em;
+border-bottom:2px solid #01339E;
+
+}
+.body
+{
+font-size: 1em;
+}
+#Reportes_888_333
+{
+ display:FLEX;
+ justify-content: center;
+font-size: 1em;
+
+
+}
+
+#ModeloFuncionalNivel2B
+{color:    #01339E;
+font-size: 1em;
+border-bottom:2px solid #01339E;
+font-weight: bold;
+	
+}
+#Reportes01_888_333
+{
+
+padding-right:88px;
+}
+
+.contenidoTabla_333_888 thead tr th{
+	color:white;
+background:#7db1ee;
+   padding:6px;
+   text-align:center;
+font-family: 'Trebuchet MS', Helvetica, sans-serif;
+	  font-size: 1em;
+
+}
+.contenidoTabla_333_888 tbody tr td{
+   border-bottom:1px solid #01339E;
+   border-left:1px solid #01339E;
+   border-right:1px solid #01339E;
+   padding:6px;
+      text-align:center;
+font-family: 'Trebuchet MS', Helvetica, sans-serif;
+  font-size: 1em;
+}
+h1{
+	font-family: 'Trebuchet MS', Helvetica, sans-serif;
+	font-size: 1em;
+}
+

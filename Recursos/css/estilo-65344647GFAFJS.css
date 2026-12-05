@@ -1,0 +1,37 @@
+
+#Contenedor-division-65344647GFAFJS section
+{
+   margin-left: auto;
+   margin-right: auto;
+   margin-bottom: 15px;
+   width: 160px;
+   background: #4C60A3;
+    padding: 10px;
+    
+}
+#Contenedor-division-65344647GFAFJS 
+{
+    display: flex;
+    flex-wrap: wrap;
+    padding:10px;
+    
+}
+#Contenedor-division-65344647GFAFJS section p
+{
+    text-align: center;
+    color: white;
+}
+
+#Contenedor-division-65344647GFAFJS section img
+{
+    margin-left:25%;
+    margin-right: 25%;
+    width: 50%;
+    
+}
+#Contenedor-modulo-65344647GFAFJS h1
+{
+    text-align: center;
+}
+
+

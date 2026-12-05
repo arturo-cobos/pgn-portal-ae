@@ -1,0 +1,13 @@
+table thead tr th 
+{
+	color:white;
+	background:#2D5089;
+}
+table thead tr td 
+{
+	border-bottom: 1px solid #2D5089;
+}
+table{
+	margin-top:10px;
+	width: 80%;
+}

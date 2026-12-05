@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css?family=Quicksand&display=swap');
+
+
+.arrow_boxfdf34 {
+	position: relative;
+	background: #0296D6;
+	border: 4px solid #0296D6;
+	margin-left: -11px;
+
+
+}
+.arrow_boxfdf34:after, .arrow_boxfdf34:before {
+	left: 100%;
+	top: 40%;
+	border: solid transparent;
+	content: " ";
+	height: 0;
+	width: 0;
+	position: absolute;
+	pointer-events: none;
+}
+
+.arrow_boxfdf34:after {
+	border-color: rgba(2, 150, 214, 0);
+	border-left-color:#0296D6;
+	border-width: 15px;
+	margin-top: 0px;
+}
+.arrow_boxfdf34:before {
+	border-color: rgba(194, 225, 245, 0);
+	border-left-color: #0296D6;
+	border-width: 20px;
+	margin-top: 0px;
+}
+.contenedorConVideofdf34Visible
+{ 
+
+ height: 100%;
+ font-family: 'Quicksand', sans-serif;
+ text-align: center;    
+ display: flex; 
+ width: 100%;  
+ justify-content: center;
+ align-items: center; 
+ padding-left:20px;
+ padding-right:20px;
+
+}
+.contenedorConVideofdf34Oculto
+{ 
+
+ height: 100%;
+ font-family: 'Quicksand', sans-serif;
+ text-align: center;    
+ display: none; 
+ width: 100%;  
+ justify-content: center;
+ align-items: center;
+
+
+}
+#areaPreguntasfdf34
+{
+	width: 30%;   
+	height: 40%;
+	padding: 10px;
+	cursor: pointer;
+	 border-radius: 100px;
+	 margin-top:-250px;
+	 color:white;
+	 padding:50px;
+    
+
+	
+}
+
+video {
+	width: 100%; 
+	height: auto;
+
+  }
+#areaVideosfdf34{
+  width: 100%;   
+ height: 100%;
+}
+#valor01{
+	font-size:1.4em; 
+	font-weight: 600;
+}
+.contenedorSoloPreguntas949599Oculto
+{
+padding: 20px;
+	font-family: 'Quicksand', sans-serif;
+	justify-content: center;
+	align-items: center;
+	text-align: center;  
+	margin: auto;
+	display: none;
+
+
+	}
+	.contenedorSoloPreguntas949599OVisible
+	{
+	padding: 20px;
+		font-family: 'Quicksand', sans-serif;
+		justify-content: center;
+		align-items: center;
+		text-align: center;  
+		margin: auto;
+		
+	
+		}
+	
+	table {  
+	background-color: white;  
+	width: 100%;  
+	
+  } 
+tr:nth-child(even){
+    background: #FFFFFF;
+}
+tr:nth-child(odd){
+		background: #0296D6;
+	}
+table tbody tr td 
+{
+	cursor: pointer
+}
+.contenedorSoloPreguntas949599OVisible h2
+{
+	font-size:1.2em;
+}
